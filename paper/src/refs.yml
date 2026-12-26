@@ -1,0 +1,36 @@
+abs:
+  type: article
+  title: "Periodic Jacobi matrices on trees"
+  author: ["Avni, Nir", "Breuer, Jonathan", "Simon, Barry"]
+  date: 2020
+  page-range: "107241"
+  parent:
+    type: periodical
+    title: Advances in Mathematics
+    volume: 370
+  url: https://arxiv.org/abs/1911.02612
+leighton:
+  type: article
+  title: "Finite common coverings of graphs"
+  author: Leighton, Frank Thomson
+  date: 1982
+  page-range: 231-238
+  parent:
+    type: periodical
+    title: Journal of Combinatorial Theory, Series B
+    volume: 33
+lang:
+  type: book
+  title: Algebra
+  author: Lang, Serge
+  edition: 3
+  date: 2002
+  publisher: Springer
+watanabe:
+  type: article
+  title: "Gaussian belief propagation and periodic Jacobi matrices on trees: spectral curve, antibound poles, and fixed points"
+  author: Watanabe, Yusuke
+  date: 2026
+  serial-number:
+    arxiv: "2611.29381"
+  url: https://arxiv.org/abs/2611.29381
