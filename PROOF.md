@@ -105,7 +105,7 @@ is symmetric in $`\delta_1`$ and $`\delta_2`$. Take $`\delta_1=\partial`$ and $`
 Let $`H(b,a)`$ be the finite symmetric matrix on $`\mathbb R^V`$ with diagonal $`b`$ to which every edge $`e=ij`$ adds $`a_e(E_{ij}+E_{ji})`$. So a loop adds $`2a_e`$ to the diagonal. For signs $`s\in\{\pm1\}^E`$ let $`sa`$ be the weights $`s_ea_e`$. In this section the weights are arbitrary real numbers. Let $`K(G;b,a)`$ be the space of all $`(\beta,\alpha)\in\mathbb R^V\times\mathbb R^E`$ with
 
 ```math
-\operatorname{tr}\bigl(H(b,sa)^k\,H(\beta,s\alpha)\bigr)=0\quad\text{for all signs } s \text{ and all } k\ge0.\qquad\qquad (3)
+\mathrm{tr}\bigl(H(b,sa)^k\,H(\beta,s\alpha)\bigr)=0\quad\text{for all signs } s \text{ and all } k\ge0.\qquad\qquad (3)
 ```
 
 These are the directions in which the traces of all powers of all matrices $`H(b,sa)`$ have derivative zero.
@@ -145,19 +145,19 @@ W=-\nu[a\sigma]-2h_x-2m^TRh,\qquad \sigma_e=\tau_i+\tau_j\ \text{ for } e=ij.
 Let $`\Delta'`$ be the matrix $`H(\beta',\alpha')`$ of the direction with the coordinates $`(\beta,\alpha,\omega,\eta)`$, in the rotated basis, and let $`\Delta=H(\beta,\alpha)`$. Then
 
 ```math
-Q\operatorname{tr}\bigl((z-H')^{-1}\Delta'\bigr)=\eta+\omega W+Q\operatorname{tr}(R\Delta)+\nu[\alpha]+2h^TRh[\alpha]+h^TR\Delta Rh.\qquad\qquad (4)
+Q\,\mathrm{tr}\bigl((z-H')^{-1}\Delta'\bigr)=\eta+\omega W+Q\,\mathrm{tr}(R\Delta)+\nu[\alpha]+2h^TRh[\alpha]+h^TR\Delta Rh.\qquad\qquad (4)
 ```
 
 To see this, write the inverse of $`z-H'`$ with the Schur complement $`Q`$. For $`\omega=0`$ this gives (4). Put $`\rho=Rh`$, and let $`\rho_i`$ be the coordinate of $`\rho`$ at the image of $`i`$. The coefficient of $`\omega`$ is
 
 ```math
--\nu[a\sigma]-2\rho^Th[a\sigma]+2(b_x-B)\rho_x-Q\operatorname{tr}\bigl(R\,H(0,a\sigma)\bigr)-\rho^TH(0,a\sigma)\rho .
+-\nu[a\sigma]-2\rho^Th[a\sigma]+2(b_x-B)\rho_x-Q\,\mathrm{tr}\bigl(R\,H(0,a\sigma)\bigr)-\rho^TH(0,a\sigma)\rho .
 ```
 
 If $`\tau_i\ne0`$, then the image of $`i`$ is $`x`$. This gives
 
 ```math
-\operatorname{tr}\bigl(RH(0,a\sigma)\bigr)=2\rho_x,\qquad \rho^TH(0,a\sigma)\rho=2\rho_x\,h^T\rho,\qquad \nu\rho_x-\rho^Th[a\sigma]=-\sum_{e=ij}a_e(\tau_j^2\rho_i+\tau_i^2\rho_j).
+\mathrm{tr}\bigl(RH(0,a\sigma)\bigr)=2\rho_x,\qquad \rho^TH(0,a\sigma)\rho=2\rho_x\,h^T\rho,\qquad \nu\rho_x-\rho^Th[a\sigma]=-\sum_{e=ij}a_e(\tau_j^2\rho_i+\tau_i^2\rho_j).
 ```
 
 So the terms with $`B`$ and with $`h^T\rho`$ cancel, and the coefficient of $`\omega`$ is $`-\nu[a\sigma]-2(z-b_x)\rho_x-2\sum_{e=ij} a_e(\tau_j^2\rho_i+\tau_i^2\rho_j)`$. The row $`x`$ of $`(z-H)\rho=h`$ is $`(z-b_x)\rho_x=h_x+(X_x+X_y)^T\rho`$, and the last sum is $`(\tau_x^2X_x+\tau_y^2X_y)^T\rho`$. Together this is $`W`$.
@@ -165,12 +165,12 @@ So the terms with $`B`$ and with $`h^T\rho`$ cancel, and the coefficient of $`\o
 *The limit.* Suppose that $`(\beta',\alpha')\in K(G';b',a')`$. Then the left side of (4) is zero for all signs $`s`$ on $`E`$, as a power series in $`X=1/z`$. Write $`(\beta,\alpha)=B^{-1}(\tilde\beta,\tilde\alpha)`$. The right side of (4) becomes $`L_0+B^{-1}L_1`$ with two linear maps $`L_0,L_1`$ of $`(\tilde\beta,\tilde\alpha,\omega,\eta)`$ that do not depend on $`B`$, and
 
 ```math
-L_0=\eta+\omega W_s-\operatorname{tr}\bigl(R_s\,H(\tilde\beta,s\tilde\alpha)\bigr),
+L_0=\eta+\omega W_s-\mathrm{tr}\bigl(R_s\,H(\tilde\beta,s\tilde\alpha)\bigr),
 ```
 
 where the index $`s`$ means that $`a`$ is replaced by $`sa`$. For large $`B`$ the kernel of $`L_0+B^{-1}L_1`$ is not larger than the kernel of $`L_0`$. So $`\dim K(G';b',a')\le\dim\ker L_0`$ for large $`B`$. On $`\ker L_0`$ with $`\omega=0`$ the constant coefficient in $`X`$ gives $`\eta=0`$, and then $`(\tilde\beta,\tilde\alpha)\in K(G;b,a)`$. This proves (i).
 
-*The closed trail.* For (ii) we show that $`\omega=0`$ on $`\ker L_0`$. Let $`e_1,\dots,e_l`$ be the edges of a closed trail at $`x`$ that avoids $`y`$. For a function of the signs, let the *trail coefficient* be the coefficient of the monomial $`s_{e_1}\cdots s_{e_l}`$, after all squares $`s_e^2`$ are replaced by $`1`$. Look at the coefficient of $`X^{l-1}`$ in $`L_0=0`$. The term $`\eta`$ does not depend on $`s`$. In the trace the coefficient of $`X^{l-1}`$ is zero for $`l=1`$ and $`\operatorname{tr}\bigl(H(b,sa)^{l-2}H(\tilde\beta,s\tilde\alpha)\bigr)`$ for $`l\ge2`$. It has degree at most $`l-1`$ in $`s`$. So in both terms the trail coefficient is zero. For $`l\ge2`$ the coefficient of $`X^{l-1}`$ in $`W_s`$ is
+*The closed trail.* For (ii) we show that $`\omega=0`$ on $`\ker L_0`$. Let $`e_1,\dots,e_l`$ be the edges of a closed trail at $`x`$ that avoids $`y`$. For a function of the signs, let the *trail coefficient* be the coefficient of the monomial $`s_{e_1}\cdots s_{e_l}`$, after all squares $`s_e^2`$ are replaced by $`1`$. Look at the coefficient of $`X^{l-1}`$ in $`L_0=0`$. The term $`\eta`$ does not depend on $`s`$. In the trace the coefficient of $`X^{l-1}`$ is zero for $`l=1`$ and $`\mathrm{tr}\bigl(H(b,sa)^{l-2}H(\tilde\beta,s\tilde\alpha)\bigr)`$ for $`l\ge2`$. It has degree at most $`l-1`$ in $`s`$. So in both terms the trail coefficient is zero. For $`l\ge2`$ the coefficient of $`X^{l-1}`$ in $`W_s`$ is
 
 ```math
 -2\,\bigl((1+\tau_x^2)X_x+(1+\tau_y^2)X_y\bigr)^T H(b,sa)^{l-2}\,\bigl(\tau_xX_x+\tau_yX_y\bigr).
@@ -228,7 +228,7 @@ u^T\Delta(b,a)\,u=0\quad\text{whenever } H(b,a)u=zu \text{ and } u \text{ has no
 
 where $`\Delta(b,a)=H(\beta,\alpha)`$ with $`\beta_v=B_v(b,a^2)`$ and $`\alpha_e=\tfrac12a_e\Gamma_e(b,a^2)`$.
 
-*Step 4. Traces.* Put $`T(z;b,a)=\operatorname{tr}\bigl(\operatorname{adj}(z-H(b,a))\,\Delta(b,a)\bigr)`$. This is a polynomial in $`z,b,a`$ of degree less than $`p`$ in $`z`$. We claim that $`T=0`$. First let $`H(b,a)u=zu`$ with all $`u_v\gt0`$ and all $`a_e\gt0`$. The quadratic form of $`z-H(b,a)`$ is $`y\mapsto\sum_{e=ij}a_eu_iu_j(y_i/u_i-y_j/u_j)^2`$, so its kernel is spanned by $`u`$, since $`G`$ is connected. Hence the adjugate is a multiple of $`uu^T`$, and $`T(z;b,a)=0`$ by (7).
+*Step 4. Traces.* Put $`T(z;b,a)=\mathrm{tr}\bigl(\mathrm{adj}(z-H(b,a))\,\Delta(b,a)\bigr)`$. This is a polynomial in $`z,b,a`$ of degree less than $`p`$ in $`z`$. We claim that $`T=0`$. First let $`H(b,a)u=zu`$ with all $`u_v\gt0`$ and all $`a_e\gt0`$. The quadratic form of $`z-H(b,a)`$ is $`y\mapsto\sum_{e=ij}a_eu_iu_j(y_i/u_i-y_j/u_j)^2`$, so its kernel is spanned by $`u`$, since $`G`$ is connected. Hence the adjugate is a multiple of $`uu^T`$, and $`T(z;b,a)=0`$ by (7).
 
 Suppose that $`T\ne0`$. For a variable $`\varepsilon`$ write $`T(z;b,\varepsilon\rho)=\varepsilon^mT_0(z;b,\rho)+\varepsilon^{m+1}(\cdots)`$ with a polynomial $`T_0\ne0`$. Fix a vertex $`i`$, numbers $`\rho_e\gt0`$ and a potential $`b`$ with $`b_j\lt b_i`$ for all $`j\ne i`$. Let $`d_j`$ be the distance from $`j`$ to $`i`$. Define $`y_i=1`$ and, by recursion on the distance,
 
@@ -238,7 +238,7 @@ y_j=\frac1{b_i-b_j}\sum_{e=jj',\ d_{j'}=d_j-1}\rho_e\,y_{j'}\gt0\qquad(j\ne i).
 
 For $`\varepsilon\gt0`$ take $`z=b_i`$, $`u_j=\varepsilon^{d_j}y_j`$ and $`a=\varepsilon\rho`$, and let $`b(\varepsilon)`$ be the potential with $`H(b(\varepsilon),a)u=zu`$. Its entry at $`j`$ is $`z-\sum_{e=jj'}\varepsilon^{1+d_{j'}-d_j}\rho_ey_{j'}/y_j`$. So $`b(\varepsilon)\to b`$ for $`\varepsilon\to0`$. Since $`T(b_i;b(\varepsilon),\varepsilon\rho)=0`$, division by $`\varepsilon^m`$ and $`\varepsilon\to0`$ give $`T_0(b_i;b,\rho)=0`$. This holds on an open set of $`(b,\rho)`$, so the polynomial $`T_0(b_i;b,\rho)`$ is zero, for every vertex $`i`$. So $`T_0`$, as a polynomial in $`z`$ of degree less than $`p`$, has the $`p`$ different zeros $`b_i`$. Hence $`T_0=0`$, a contradiction.
 
-*Step 5. The end.* Since $`T=0`$, the expansion of $`(z-H)^{-1}`$ in powers of $`1/z`$ gives $`\operatorname{tr}\bigl(H(b,a)^k\Delta(b,a)\bigr)=0`$ for all $`k`$ and all real $`b,a`$. Replace $`a`$ by $`sa`$ with signs $`s`$. The polynomials $`B_v,\Gamma_e`$ only depend on $`a^2`$, so $`\Delta(b,sa)=H(\beta,s\alpha)`$ with the same $`\beta,\alpha`$. Hence $`(\beta,\alpha)\in K(G;b,a)`$ for all $`(b,a)`$. By Proposition 6 this space is zero for generic $`(b,a)`$. So all $`B_v`$ and $`\Gamma_e`$ are zero, a contradiction. ∎
+*Step 5. The end.* Since $`T=0`$, the expansion of $`(z-H)^{-1}`$ in powers of $`1/z`$ gives $`\mathrm{tr}\bigl(H(b,a)^k\Delta(b,a)\bigr)=0`$ for all $`k`$ and all real $`b,a`$. Replace $`a`$ by $`sa`$ with signs $`s`$. The polynomials $`B_v,\Gamma_e`$ only depend on $`a^2`$, so $`\Delta(b,sa)=H(\beta,s\alpha)`$ with the same $`\beta,\alpha`$. Hence $`(\beta,\alpha)\in K(G;b,a)`$ for all $`(b,a)`$. By Proposition 6 this space is zero for generic $`(b,a)`$. So all $`B_v`$ and $`\Gamma_e`$ are zero, a contradiction. ∎
 
 ## 5. Proof of Theorem 1
 
@@ -304,7 +304,7 @@ Let $`H=H(b,a)`$. If $`G`$ has exactly one cycle, fix an edge $`e_0=xy`$ of the 
 >
 > Lean: `mem_isoDos_tree`, `mem_isoDos_cycle`.
 
-*Proof.* (i) A tree is its own universal cover. So $`\mu_k=\operatorname{tr}H^k`$.
+*Proof.* (i) A tree is its own universal cover. So $`\mu_k=\mathrm{tr}\,H^k`$.
 
 (ii) First a remark on trees. Let $`N`$ be the matrix with diagonal entries $`d_v`$ and entries $`-Xa_e`$ for the edges $`e=ij`$ of a tree, where the $`d_v`$ are power series with constant coefficient $`1`$. If $`u,f`$ solve $`u_vd_v=1+F_v`$ and $`f_e(1+f_e)=X^2a_e^2u_iu_j`$, then
 
@@ -330,9 +330,9 @@ At $`X=0`$ this is $`16M^2-16M=0`$. So there is only one solution with $`M(0)=1`
 
 Conversely, let $`\theta`$ and $`\theta'`$ have the same moments, so the same $`M`$, and let $`Q^\pm`$ be the polynomials for $`\theta'`$. Let $`\lambda`$ be the largest eigenvalue of $`H`$. By Perron and Frobenius it is simple, and $`\lambda-H^-`$ is positive definite, because the sign of $`e_0`$ cannot be removed by a change of signs at the vertices. So $`\det(z-H)\det(z-H^-)`$ changes its sign at $`z=\lambda`$. Suppose that $`P^++P^-\ne Q^++Q^-`$. The difference of the two equations (10) shows that $`M`$ is a rational function. So the discriminant $`256\,P^+P^-`$ of (10) is the square of a rational function, and it cannot be negative on an interval, a contradiction. Hence $`P^++P^-=Q^++Q^-`$ and $`(P^+-P^-)^2=(Q^+-Q^-)^2`$. So either $`P^\pm=Q^\pm`$ or $`P^\pm=Q^\mp`$. In the second case the largest eigenvalue of $`H`$ for $`\theta`$ is the largest eigenvalue of $`H^-`$ for $`\theta'`$, which is smaller than the largest eigenvalue of $`H`$ for $`\theta'`$. By symmetry the opposite is also true, a contradiction. ∎
 
-*Proof of Theorem 2.* The characteristic polynomial of a matrix of size $`p`$ is determined by the traces of its powers with exponents $`1,\dots,p`$, and conversely. For a tree, $`\mathcal I(\theta)`$ is therefore given by the $`p`$ equations $`\operatorname{tr}H^k=\text{const}`$, $`1\le k\le p`$, for $`2p-1`$ variables. If $`G`$ has one cycle of length $`\ell`$, then $`\operatorname{tr}H^k=\operatorname{tr}(H^-)^k`$ for $`k\lt\ell`$, since a closed walk of length less than $`\ell`$ does not go around the cycle. So $`\mathcal I(\theta)`$ is given by the functions $`\operatorname{tr}H^k`$ with $`1\le k\le p`$ and $`\operatorname{tr}(H^-)^k`$ with $`\ell\le k\le p`$. These are $`2p-\ell+1`$ functions of $`2p`$ variables.
+*Proof of Theorem 2.* The characteristic polynomial of a matrix of size $`p`$ is determined by the traces of its powers with exponents $`1,\dots,p`$, and conversely. For a tree, $`\mathcal I(\theta)`$ is therefore given by the $`p`$ equations $`\mathrm{tr}\,H^k=\text{const}`$, $`1\le k\le p`$, for $`2p-1`$ variables. If $`G`$ has one cycle of length $`\ell`$, then $`\mathrm{tr}\,H^k=\mathrm{tr}(H^-)^k`$ for $`k\lt\ell`$, since a closed walk of length less than $`\ell`$ does not go around the cycle. So $`\mathcal I(\theta)`$ is given by the functions $`\mathrm{tr}\,H^k`$ with $`1\le k\le p`$ and $`\mathrm{tr}(H^-)^k`$ with $`\ell\le k\le p`$. These are $`2p-\ell+1`$ functions of $`2p`$ variables.
 
-The derivative of $`\operatorname{tr}H(b,sa)^k`$ in the direction $`(\beta,\alpha)`$ is $`k\operatorname{tr}\bigl(H(b,sa)^{k-1}H(\beta,s\alpha)\bigr)`$. So the common kernel of the differentials of these functions is $`K(G;b,a)`$. Indeed, by the theorem of Cayley and Hamilton the conditions (3) with $`k\lt p`$ imply the others. The conditions for $`H^-`$ with $`k\lt\ell-1`$ agree with those for $`H`$, again because the closed walks are too short. And signs at the vertices change every $`s`$ into the trivial one or, if there is a cycle, into the one that only changes $`e_0`$. By Proposition 6 the dimension of the kernel is at most $`(2p-1)-p=p-1`$ for a tree and at most $`2p-(2p-\ell+1)=\ell-1`$ for one cycle, for generic $`\theta`$. So the differentials are linearly independent, and the implicit function theorem gives the claim. ∎
+The derivative of $`\mathrm{tr}\,H(b,sa)^k`$ in the direction $`(\beta,\alpha)`$ is $`k\,\mathrm{tr}\bigl(H(b,sa)^{k-1}H(\beta,s\alpha)\bigr)`$. So the common kernel of the differentials of these functions is $`K(G;b,a)`$. Indeed, by the theorem of Cayley and Hamilton the conditions (3) with $`k\lt p`$ imply the others. The conditions for $`H^-`$ with $`k\lt\ell-1`$ agree with those for $`H`$, again because the closed walks are too short. And signs at the vertices change every $`s`$ into the trivial one or, if there is a cycle, into the one that only changes $`e_0`$. By Proposition 6 the dimension of the kernel is at most $`(2p-1)-p=p-1`$ for a tree and at most $`2p-(2p-\ell+1)=\ell-1`$ for one cycle, for generic $`\theta`$. So the differentials are linearly independent, and the implicit function theorem gives the claim. ∎
 
 ## 8. Theta graphs
 
@@ -362,7 +362,7 @@ Then $`P_n`$ is the characteristic polynomial of the path with squared weights $
 >
 > Lean: `path_inverse`, `path_forward`.
 
-*Proof.* Suppose that $`Q(\lambda)P'(\lambda)\gt0`$ at all zeros of $`P`$. Then $`Q/P=\sum_\lambda\varrho_\lambda/(z-\lambda)`$ with all $`\varrho_\lambda\gt0`$. For real $`\alpha\ge0`$ and $`\beta`$ consider $`g=\alpha z-\beta-Q/P`$. For nonreal $`z`$ the imaginary part of $`g(z)`$ is $`\operatorname{Im}z\,\bigl(\alpha+\sum_\lambda\varrho_\lambda|z-\lambda|^{-2}\bigr)\ne0`$, and on the real line $`g'\gt0`$. So the numerator $`S=(\alpha z-\beta)P-Q`$ has only real and simple zeros, and $`S'P\gt0`$ at these zeros.
+*Proof.* Suppose that $`Q(\lambda)P'(\lambda)\gt0`$ at all zeros of $`P`$. Then $`Q/P=\sum_\lambda\varrho_\lambda/(z-\lambda)`$ with all $`\varrho_\lambda\gt0`$. For real $`\alpha\ge0`$ and $`\beta`$ consider $`g=\alpha z-\beta-Q/P`$. For nonreal $`z`$ the imaginary part of $`g(z)`$ is $`\mathrm{Im}\,z\,\bigl(\alpha+\sum_\lambda\varrho_\lambda|z-\lambda|^{-2}\bigr)\ne0`$, and on the real line $`g'\gt0`$. So the numerator $`S=(\alpha z-\beta)P-Q`$ has only real and simple zeros, and $`S'P\gt0`$ at these zeros.
 
 With $`\alpha=1`$ and $`\beta=b_{n+1}`$ this shows by induction on $`n`$ that $`P_{n+1}`$ has only real and simple zeros and that $`P_{n+1}'P_n\gt0`$ at them. This is the direct part.
 
